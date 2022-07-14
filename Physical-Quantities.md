@@ -1,12 +1,11 @@
 The following example shows how to use physical quantities:
 
-`
-auto a = 10_cm;
+`auto a = 10_cm;`
 
-auto b = 10_sec;
+`auto b = 10_sec;`
 
-auto c = a / b;
-`
+`auto c = a / b;`
+
 And that defines 3 variables; A distance, a time, and a velocity. The compiler knew it's a distance because of the suffix _cm. And the same for the time through the suffix _sec. For the velocity, it's simply because it's a distance divided by a time.
 
 The following physical quantities and units are supported:
