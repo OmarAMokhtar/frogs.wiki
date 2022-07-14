@@ -1,1 +1,5 @@
-Frogs++ is a C++ physics and mathematics framework that makes formulas more readable, abstract, and less error prone. For example, it enforces the usage of physical units (meters, seconds, kgs .. etc) so that you never make a conversion human error by mixing up inches and centimeters or assigning a velocity to an acceleration. It also helps you get the derivative of mathematical formulas written in C++. That way you'll guarantee that the derivative formula is correct and always consistent with the last change in the code. Along with many other utilities that makes you code less.
+Frogs++ is a C++ physics and mathematics framework that makes formulas more readable, abstract, and less error prone. For example, it enforces the usage of physical quantities (meters, seconds, kgs .. etc) so that you never make a conversion human error by mixing up inches and centimeters or assigning a velocity to an acceleration. It also helps you get the derivative of mathematical formulas written in C++. That way you'll guarantee that the derivative formula is correct and always consistent with the last change in the code. Along with many other utilities that makes you code less.
+
+Learn about [Physical Quantities](https://github.com/OmarAMokhtar/frogs/wiki/Physical-Quantities)
+
+Learn about [Active Expressions](https://github.com/OmarAMokhtar/frogs/wiki/Active-Expressions)
