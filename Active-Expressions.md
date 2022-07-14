@@ -1,5 +1,3 @@
-## What are they?
-
 When we have a C++ expression like this:
 
 `double x = 10.0;`
