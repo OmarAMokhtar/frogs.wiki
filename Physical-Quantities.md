@@ -1,3 +1,5 @@
+## How to use them?
+
 The following example shows how to use physical quantities:
 
 `auto a = 10_cm;`
@@ -50,7 +52,7 @@ Or you could convert it to a specific unit:
 
 `c.toMetersPerSecond();`
 
-The following physical quantities and units are supported:
+## What are the available types/units?
 
 ### Distance, Area, Volume:
 
@@ -69,6 +71,11 @@ Miles (_miles)
 Inches (_inch)
 
 Feet (_ft)
+
+### Angle:
+
+Radians (_rad)
+Degrees (_deg)
 
 ### Time:
 
